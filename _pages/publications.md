@@ -8,7 +8,7 @@ author_profile: true
 Publications are listed in reverse chronological order. The most up-to-date list of my publications can be found on my [Google Scholar profile](https://scholar.google.com/citations?user=ZcguQt4AAAAJ&hl=en).
 
 ## Conference publications
-1. <span style="color:blue">**[PPoPP '27]**</span> .*      
+1. <span style="color:blue">**[PPoPP '27]**</span> PaB-tree: Parallel B+-tree with Batch Updates.*      
 Ziyang Men, Yan Gu, Yihan Sun, and **Helen Xu**.     
 ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP), 2027.
 [arXiv](https://arxiv.org/abs/2611.09172){: .btn}

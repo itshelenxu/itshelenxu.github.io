@@ -17,7 +17,7 @@ I am an assistant professor at Georgia Tech in the [School of Computational Scie
 - Software performance engineering
 
 ## Good news, everyone
-<span style="color:blue">**[Sep. '26]**</span> Our paper "PaB-tree: Parallel B+-tree with Batch Updates" has been accepted to PPoPP '27. Congratulations Ziyang!
+<span style="color:blue">**[Oct. '26]**</span> Our paper "PaB-tree: Parallel B+-tree with Batch Updates" has been accepted to PPoPP '27. Congratulations Ziyang!
 
 <span style="color:blue">**[Sep. '26]**</span> Our paper "A Simple Optimistic B-Skiplist Algorithm" has been accepted to ALENEX '27. Congratulations Jianting and Eddy!
 
