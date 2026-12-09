@@ -8,17 +8,17 @@ author_profile: true
 Publications are listed in reverse chronological order. The most up-to-date list of my publications can be found on my [Google Scholar profile](https://scholar.google.com/citations?user=ZcguQt4AAAAJ&hl=en).
 
 ## Conference publications
-1. <span style="color:blue">**[PPoPP '27]**</span> PaB-tree: Parallel B+-tree with Batch Updates.*      
+1. <span style="color:blue">**[PPoPP '27]**</span> *PaB-tree: Parallel B+-tree with Batch Updates.*      
 Ziyang Men, Yan Gu, Yihan Sun, and **Helen Xu**.     
 ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP), 2027.
 [arXiv](https://arxiv.org/abs/2611.09172){: .btn}
 
-1. <span style="color:blue">**[ALENEX '27]**</span> A Simple Optimistic B-Skiplist Algorithm.*      
+1. <span style="color:blue">**[ALENEX '27]**</span> *A Simple Optimistic B-Skiplist Algorithm.*      
 Jianting Guo, Yicong Luo, and **Helen Xu**.     
 SIAM Symposium on Algorithm Engineering and Experiments (ALENEX), 2027.
 [arXiv](https://arxiv.org/abs/2610.37977){: .btn}
 
-1. <span style="color:blue">**[EDBT '27]**</span> C2: Cache-Conscious Succinct Tries with Adaptive Unary Path Compression.*      
+1. <span style="color:blue">**[EDBT '27]**</span> *C2: Cache-Conscious Succinct Tries with Adaptive Unary Path Compression.*      
 Kepan Zhang, Tiancheng Zhao, and **Helen Xu**.     
 The 30th International Conference on Extending Database Technology (EDBT), 2027.        
 [arXiv](https://arxiv.org/pdf/2606.16104){: .btn} [code](https://github.com/alexztc/C2){: .btn}
@@ -122,8 +122,7 @@ ACM Symposium on Principles of Database Systems (PODS), 2017.
 [pdf](https://itshelenxu.github.io/files/papers/wosl-pods-17.pdf){: .btn} [ACM](https://dl.acm.org/doi/10.1145/3034786.3056117){: .btn}
 
 ## Peer-reviewed short publications
-1. <span style="color:blue">**[HPEC '25]**</span> *
-pdGRASS: A Fast Parallel Density-Aware Algorithm for Graph Spectral Sparsification.*      
+1. <span style="color:blue">**[HPEC '25]**</span> *pdGRASS: A Fast Parallel Density-Aware Algorithm for Graph Spectral Sparsification.*      
 Tiancheng Zhao, Zekun Yin, Huihai An, Xiaoyu Yang, Zhou Jin, Jiasi Shen, and **Helen Xu**.     
 IEEE High Performance Extreme Computing Conference (HPEC), 2025.      
 <span style="color:red">**Best student paper.**</span>     
